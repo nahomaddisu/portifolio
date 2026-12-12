@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nahom Addisu Falta – Student developer from Wolaita Sodo, Ethiopia</title>
+<meta name="description" content="Nahom Addisu Falta built the LAN-based exam platform used by all 120 graduating students at Wolaita Liqa School. Software, robotics and teaching from Wolaita Sodo, Ethiopia.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232a77bb'/><text x='50' y='70' font-size='60' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'>N</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+
+<header class="dock-wrap">
+  <nav class="dock" aria-label="Main">
+    <span class="thumb" aria-hidden="true"></span>
+      <a href="#home" class="active" aria-current="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5V20a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
+      <a href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4.2-6.5 8-6.5s7 2 8 6.5"/></svg><span>About</span></a>
+      <a href="#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M8 21h8M12 18v3"/></svg><span>Projects</span></a>
+      <a href="#services"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg><span>Services</span></a>
+      <a href="#experience"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3 13h18"/></svg><span>Experience</span></a>
+      <a href="#skills"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.1 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.1 6.1-.7z"/></svg><span>Skills</span></a>
+      <a href="#recognition"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H4.5c0 3 1.5 4.5 3.7 4.8M16 6h3.5c0 3-1.5 4.5-3.7 4.8M12 13v4M8.5 20h7M10 17h4"/></svg><span>Awards</span></a>
+      <a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span>Contact</span></a>
+  </nav>
+</header>
+
+<main>
+  <!-- HOME -->
+  <section id="home" class="hero">
+    <div class="tech" aria-hidden="true">
+      <svg class="circuit" viewBox="0 0 640 720" fill="none">
+        <path d="M640 90H470l-60 60H300l-50 50v90"/>
+        <path d="M640 210H560l-40 40v120l-50 50H380"/>
+        <path d="M640 470H520l-50 50v110l-40 40H250"/>
+        <path d="M640 600h-80l-30 30v90"/>
+        <path d="M410 150V40"/>
+        <path d="M470 90V0"/>
+        <circle cx="250" cy="290" r="6"/><circle cx="380" cy="420" r="6"/><circle cx="250" cy="670" r="6"/><circle cx="410" cy="40" r="5"/><circle cx="560" cy="630" r="5"/><circle cx="520" cy="250" r="5"/>
+      </svg>
+      <span class="sym s1">&lt;/&gt;</span><span class="sym s2">{ }</span><span class="sym s3">01</span><span class="sym s4">#</span>
+    </div>
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <h1>Nahom Addisu Falta</h1>
+        <p class="role">Student developer from Wolaita Sodo, Ethiopia</p>
+        <p class="lead">I build software that helps schools work better. My LAN-based exam platform replaced paper tests for all 120 graduating students at Wolaita Liqa School.</p>
+        <div class="actions">
+          <a class="btn" href="#contact">Contact me</a>
+          <a class="btn ghost" href="#projects">See my projects</a>
+        </div>
+        <dl class="facts">
+          <div><dd>120</dd><dt>Students on my exam platform</dt></div>
+          <div><dd>97.55</dd><dt>GPA out of 100</dt></div>
+          <div><dd>3</dd><dt>Languages spoken</dt></div>
+        </dl>
+      </div>
+      <div class="hero-figure">
+        <div class="code glass" aria-hidden="true">
+          <div class="bar"><i></i><i></i><i></i><span>exam.js</span></div>
+<pre><span class="k">const</span> exam = <span class="k">new</span> <span class="f">LanExam</span>();
+exam.<span class="f">autoGrade</span>(students);
+<span class="c">// 120 students, no paper</span></pre>
+        </div>
+        <span class="bubble b-a glass" aria-hidden="true">&lt;/&gt;</span>
+        <span class="bubble b-b glass" aria-hidden="true">{ }</span>
+        <picture>
+          <source srcset="images/nahom-head.webp" type="image/webp">
+          <img src="images/nahom-head.png" width="1000" height="1244" alt="Portrait of Nahom Addisu Falta in a black suit and glasses, smiling">
+        </picture>
+        <p class="chip glass c1"><b>Rank 1 of 120</b>Wolaita Liqa School</p>
+        <p class="chip glass c2"><b>3rd in Ethiopia</b>Engineering and Robotics</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ME -->
+  <section id="about" class="about">
+    <div class="about-tech" aria-hidden="true">
+<pre><span class="k">const</span> nahom = {
+  from: <span class="s">"Wolaita Sodo, Ethiopia"</span>,
+  school: <span class="s">"Wolaita Liqa School"</span>,
+  gpa: <span class="n">97.55</span>,
+  builds: [<span class="s">"WLS Exam Center"</span>, <span class="s">"DailyVocabulary"</span>],
+  teaches: <span class="n">20</span>,
+  languages: [<span class="s">"Wolaitic"</span>, <span class="s">"Amharic"</span>, <span class="s">"English"</span>],
+};
+
+<span class="k">function</span> <span class="f">grow</span>() {
+  <span class="k">while</span> (curious) <span class="f">build</span>();
+}</pre>
+    </div>
+    <div class="wrap about-grid">
+      <figure class="about-figure">
+        <picture>
+          <source srcset="images/nahom-full.webp" type="image/webp">
+          <img src="images/nahom-full.png" width="900" height="1478" alt="Nahom Addisu Falta standing in a black suit" loading="lazy">
+        </picture>
+        <span class="bubble b-a glass">&lt;/&gt;</span>
+        <span class="bubble b-b glass">{ }</span>
+      </figure>
+      <div class="about-text">
+        <h2>About me</h2>
+        <p>I’ve always been a tinkerer. At about seven I was fascinated by the remote-control cars other kids played with. Later I built my own toy cars from a salvaged dynamo, then spent afternoons at a garage asking how engines really work. In early high school, software became the next thing to take apart, and I started teaching other students to build with it too.</p>
+        <p>I’m graduating from Wolaita Liqa School in July 2027 with a GPA of 97.55 out of 100. I plan to work as a computer programmer or analyst and go on to a doctorate.</p>
+        <blockquote>“A slow read is a read in progress, not a verdict.”</blockquote>
+        <!-- Put your own resume at files/Nahom-Falta-Resume.pdf. Never link your Common App PDF. -->
+        <a class="btn" href="files/Nahom-Falta-Resume.pdf" download="Nahom-Falta-Resume.pdf">Download resume</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFORMATION BAR -->
+  <div class="info">
+    <div class="wrap info-grid">
+      <p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg><span><b>Location</b>Wolaita Sodo, Ethiopia</span></p>
+      <p><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span><b>Email</b><a href="mailto:nahomeaddisu20@gmail.com">nahomeaddisu20@gmail.com</a></span></p>
+      <p><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span><b>Languages</b>Wolaitic, Amharic, English</span></p>
+      <p><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Local time</b><span id="clock">--:--:--</span></span></p>
+    </div>
+  </div>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="sec grey proj-bg">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article>
+          <h3>WLS Exam Center</h3>
+          <p>A LAN-based examination system that addresses real problems with paper exams at my school. Teachers and students use it for exams, grading is automatic, and results are managed digitally. All 120 graduating students used it.</p>
+          <p class="win">Earned Regional Recognition for Technological Innovation.</p>
+          <a class="btn" href="https://nahumaddisu.github.io/wlsexamcenter/" target="_blank" rel="noopener">Open live demo</a>
+        </article>
+        <article>
+          <h3>DailyVocabulary</h3>
+          <p>A Windows application that supports steady English vocabulary learning, with level-based exercises and daily reminders. About 50 students use it actively.</p>
+          <a class="btn" href="https://nahumaddisu.github.io/DailyVocabulary/" target="_blank" rel="noopener">Open project page</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="sec">
+    <div class="wrap">
+      <h2>Services</h2>
+      <div class="cards">
+        <div><i>&lt;/&gt;</i><h3>Software for schools</h3><p>I build systems that replace slow paper work, like exams, auto-grading and digital result management.</p></div>
+        <div><i>Aa</i><h3>Apps for learning</h3><p>I make desktop apps with level-based exercises and daily reminders that help students keep practicing.</p></div>
+        <div><i>Ω</i><h3>Robotics and electronics</h3><p>I built and programmed an automated flame sensor and a line-follower robot using robotics, 3D CAD and circuitry.</p></div>
+        <div><i>A+</i><h3>Teaching and mentoring</h3><p>I taught 20 students computer skills and I lead a 12-member group that practices speaking English.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="sec grey">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <ol class="timeline">
+        <li><b>Founder and Lead Developer, WLS Exam Center</b><em>Grades 11 and 12, Wolaita Liqa School</em><span>Built a school-wide LAN exam platform used by all 120 graduating students. It replaced paper tests with auto-grading and digital result management.</span></li>
+        <li><b>Founder and Developer, DailyVocabulary</b><em>Grades 11 and 12</em><span>Built a Windows desktop app that makes learning English words simpler, with level-based exercises and daily reminders for about 50 active student users.</span></li>
+        <li><b>Founder and Instructor, Computer Education Volunteer</b><em>Grade 11</em><span>Set up a school-approved teaching program and independently taught 20 students, from basic computer use to advanced skills.</span></li>
+        <li><b>Founder and Facilitator, Free Talk Class</b><em>Grade 11</em><span>Started a 12-member discussion group and led weekly conversations to build students’ confidence in speaking English.</span></li>
+        <li><b>Team Captain, WLS Athletics Club</b><em>Grade 11</em><span>Captained a 21-player football team for a year, organizing training sessions and mentoring teammates.</span></li>
+        <li><b>STEM Trainee, Wolaita Sodo University STEM Center</b><em>Grade 10, school break</em><span>Completed a 192-hour selective lab and built an automated flame sensor and a line-follower robot.</span></li>
+        <li><b>Independent Learner, Udacity</b><em>Grade 10</em><span>Completed four Udacity Fundamental programs covering AI, Android development, programming and data analysis.</span></li>
+      </ol>
+      <p class="edu"><b>Education.</b> Wolaita Liqa School, Wolaita Sodo, September 2021 to July 2027. Rank 1 of 120, GPA 97.55 out of 100.</p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="sec">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div><h3>Building</h3><ul class="chips"><li>Web development</li><li>Windows desktop apps</li><li>Auto-grading systems</li><li>Android development</li></ul></div>
+        <div><h3>Science and data</h3><ul class="chips"><li>Robotics</li><li>3D CAD</li><li>Circuitry</li><li>AI</li><li>Data analysis</li></ul></div>
+        <div><h3>People</h3><ul class="chips"><li>Teaching</li><li>Team leadership</li><li>Wolaitic</li><li>Amharic</li><li>English</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECOGNITION -->
+  <section id="recognition" class="sec grey">
+    <div class="wrap">
+      <h2>Recognition</h2>
+      <ul class="awards">
+        <li><i>3rd</i><div><b>Engineering and Robotics</b>11th National Science and Innovation Competition, Ministry of Education, Ethiopia (national, grade 12)</div></li>
+        <li><i>3rd</i><div><b>PATHWAYS Project Essay Competition</b>National, grade 11</div></li>
+        <li><i>State</i><div><b>Regional Recognition for Technological Innovation</b>For the LAN-based examination system (state and regional, grade 12)</div></li>
+        <li><i>95%+</i><div><b>Academic Excellence Award</b>For a 95%+ average across grades 9 to 11 (school)</div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="sec tint">
+    <div class="wrap contact">
+      <h2>Contact me</h2>
+      <p>If you’re a teacher, a school, or a team that needs software made with care, write to me.</p>
+      <a class="btn" href="mailto:nahomeaddisu20@gmail.com">nahomeaddisu20@gmail.com</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Nahom Addisu Falta, Wolaita Sodo, Ethiopia</p>
+  <a class="social" href="https://www.linkedin.com/in/nahom-addisu-falta-59229240a/" target="_blank" rel="noopener" aria-label="Nahom Addisu Falta on LinkedIn">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+    <span>LinkedIn</span>
+  </a>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
