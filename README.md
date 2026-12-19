@@ -4,7 +4,7 @@
 
 This is the source code of my personal portfolio website. It tells the story of who I am, what I have built, and what I am working toward.
 
-**Live site:** https://YOUR-SITE-URL-HERE
+**Live site:** https://www.nahomaddisu.pro.et
 
 ---
 
@@ -73,26 +73,7 @@ A fast, accessible, single-page portfolio built with plain HTML, CSS and JavaScr
 - Keyboard-friendly, skip link, and reduced-motion support
 - Resume download button
 
-**Project structure**
 
-```
-.
-├── index.html        # the whole page
-├── css/style.css     # styles and color variables
-├── js/main.js        # clock, tab bar and resume download
-├── images/           # portraits and project photo
-└── files/            # resume PDF
-```
-
-**Run it locally**
-
-Open `index.html` in a browser, or serve the folder:
-
-```bash
-python3 -m http.server 8000
-```
-
-Then visit http://localhost:8000.
 
 ## Contact
 
